@@ -3,6 +3,15 @@
 <channel>
 <title>Envy Pool</title>
 <item>
+<title>Version 0.1.2</title>
+<pubDate>Sat, 19 Dec 2026 22:09:31 GMT</pubDate>
+<sparkle:version>0.1.2</sparkle:version>
+<sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Requires macOS 27.3 or later for the disk driver. On an older Mac, Envy Pool now says so and opens Software Update instead of failing at the driver step.</p>]]></description>
+<enclosure url="https://github.com/thinkenvy/app_releases/releases/download/envy-pool-v0.1.2/EnvyPool-0.1.2.dmg" sparkle:edSignature="s5BGxtItWubLXVk+n6LAke1HdbM6h7BhfDVC5Xl+I7dQSY7Q/idMRoJocPOZ231gPcJYBs5TRKj2nHRHLHFeBw==" length="3532063" type="application/octet-stream"/>
+</item>
+<item>
 <title>Version 0.1.1</title>
 <pubDate>Sat, 19 Dec 2026 18:40:58 GMT</pubDate>
 <sparkle:version>0.1.1</sparkle:version>
