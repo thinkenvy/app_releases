@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+<title>Envy Pool</title>
+<item>
+<title>Version 0.1.0</title>
+<pubDate>Sat, 19 Dec 2026 15:21:13 GMT</pubDate>
+<sparkle:version>0.1.0</sparkle:version>
+<sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Envy Pool 0.1.0.</p>]]></description>
+<enclosure url="https://github.com/thinkenvy/app_releases/releases/download/envy-pool-v0.1.0/EnvyPool-0.1.0.dmg" sparkle:edSignature="qYU3Jz4z8AxyMPHkY+UVKEMHRU1lPRPjq8FIblo7wD0tdJUoaztdWIVBImO6pW7pWxfJ29nMRXdmOTVtKfYwAQ==" length="3493795" type="application/octet-stream"/>
+</item>
+</channel>
+</rss>
