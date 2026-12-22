@@ -3,6 +3,15 @@
 <channel>
 <title>Envy Pool</title>
 <item>
+<title>Version 0.1.7</title>
+<pubDate>Tue, 22 Dec 2026 19:02:07 GMT</pubDate>
+<sparkle:version>0.1.7</sparkle:version>
+<sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Clearer steps when macOS won&#x27;t let Envy Pool read the drives after an update: it names the right entry to switch on and never offers to make a new pool or erase drives until it can read them. Driver updates now wait for the old driver to stop, and the app tells you if a restart is needed.</p>]]></description>
+<enclosure url="https://github.com/thinkenvy/app_releases/releases/download/envy-pool-v0.1.7/EnvyPool-0.1.7.dmg" sparkle:edSignature="+LXmQQtnFylT2XgLG1WbLycFyk9GTNpwRIzSFWPsE34gUtuGwp0846HmEISZKrC5YGJ14IbINe4Ylwku/8QvCA==" length="3576532" type="application/octet-stream"/>
+</item>
+<item>
 <title>Version 0.1.6</title>
 <pubDate>Tue, 22 Dec 2026 17:37:21 GMT</pubDate>
 <sparkle:version>0.1.6</sparkle:version>
