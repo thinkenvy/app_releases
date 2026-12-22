@@ -3,6 +3,15 @@
 <channel>
 <title>Envy Pool</title>
 <item>
+<title>Version 0.1.6</title>
+<pubDate>Tue, 22 Dec 2026 17:37:21 GMT</pubDate>
+<sparkle:version>0.1.6</sparkle:version>
+<sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Fixes a bug in the disk driver that could freeze the pool during heavy use. After updating the app, also click Update the driver next to Disk driver in setup (or reinstall it in Settings): the fix is in the driver. The pool&#x27;s volumes are ejected while the driver updates, so close open files and stop copies first.</p>]]></description>
+<enclosure url="https://github.com/thinkenvy/app_releases/releases/download/envy-pool-v0.1.6/EnvyPool-0.1.6.dmg" sparkle:edSignature="MCbw+kYQwbSfcaVgoAO9rlKd+nmLRUeHtTRulHiohNDQ4AKLXChq3ZArD6GmbgYsduOifdn1PVOSC2wnTWiwAA==" length="3573868" type="application/octet-stream"/>
+</item>
+<item>
 <title>Version 0.1.5</title>
 <pubDate>Tue, 22 Dec 2026 16:37:25 GMT</pubDate>
 <sparkle:version>0.1.5</sparkle:version>
