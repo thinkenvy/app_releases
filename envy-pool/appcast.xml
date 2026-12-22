@@ -3,6 +3,15 @@
 <channel>
 <title>Envy Pool</title>
 <item>
+<title>Version 0.1.5</title>
+<pubDate>Tue, 22 Dec 2026 16:37:25 GMT</pubDate>
+<sparkle:version>0.1.5</sparkle:version>
+<sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>The background service now carries the Apple permission it needs to open the disk driver (error 0xe00002e2). After updating, click Update the service; macOS may ask you to turn on Full Disk Access again. Also: a progress bar while data spreads onto new space, full use of space when drives are added one after another, clearer steps for allowing the driver, and the hidden EFI volume no longer shows on the desktop.</p>]]></description>
+<enclosure url="https://github.com/thinkenvy/app_releases/releases/download/envy-pool-v0.1.5/EnvyPool-0.1.5.dmg" sparkle:edSignature="yzNtfy7RyBUME7W9ebzJsLu+LCSOsh3xG2pk84CLY3aL28wKJ8FC+ZkkbYqAPMrLoqryJewHov4hg3p/Kw8JAg==" length="3561332" type="application/octet-stream"/>
+</item>
+<item>
 <title>Version 0.1.2</title>
 <pubDate>Sat, 19 Dec 2026 22:09:31 GMT</pubDate>
 <sparkle:version>0.1.2</sparkle:version>
