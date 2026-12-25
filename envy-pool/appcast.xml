@@ -3,6 +3,15 @@
 <channel>
 <title>Envy Pool</title>
 <item>
+<title>Version 0.1.9</title>
+<pubDate>Fri, 25 Dec 2026 18:46:17 GMT</pubDate>
+<sparkle:version>0.1.9</sparkle:version>
+<sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>You can now delete a volume: Volumes, then Delete next to it. You type the volume&#x27;s name to confirm, your other volumes aren&#x27;t touched, and nothing is deleted while a file on it is open. After updating the app, update the service when it asks.</p>]]></description>
+<enclosure url="https://github.com/thinkenvy/app_releases/releases/download/envy-pool-v0.1.9/EnvyPool-0.1.9.dmg" sparkle:edSignature="ZnmTUlXocvYJNmpOBKspDLURYdCvKpjDqQDKWROTd0HwLsTK7Q7DoLLxktV/P7c4hMtOhRRkGCkSphr1VC5xDQ==" length="3598523" type="application/octet-stream"/>
+</item>
+<item>
 <title>Version 0.1.8</title>
 <pubDate>Tue, 22 Dec 2026 19:39:57 GMT</pubDate>
 <sparkle:version>0.1.8</sparkle:version>
